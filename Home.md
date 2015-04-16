@@ -5,7 +5,7 @@ Their senior design project will consist of a technical upgrade and some well-ne
 
 Technical upgrade:
 - Java 8
-- AngularJS will replace Backbone (and make it easier to change the UI)
+- DONE IN MILESTONE 4: AngularJS will replace Backbone (and make it easier to change the UI)
 - Cassandra version upgrade
 - ElasticSearch
 - Spring 
